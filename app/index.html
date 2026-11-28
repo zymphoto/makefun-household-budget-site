@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget</title>
+<meta name="description" content="NestEgg is a household budget site: a 50/30/20 planner, income and expense tracking, category breakdowns and savings goals — all working, all offline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">NestEgg</span>
+      <span class="brand-sub">household budget</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">50/30/20 Planner</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+    </nav>
+    <div class="month-pick">
+      <label for="monthSelect">Month</label>
+      <select id="monthSelect"></select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app" aria-live="polite"></main>
+
+<footer class="wrap foot">
+  <p><strong>NestEgg</strong> keeps one household's budget in one place. Figures shown are the Alvarez household's demo data for November 2026 — add your own and it saves in this browser (localStorage). No account, no network, nothing leaves your device.</p>
+  <p class="foot-small">How it works: take-home pay is split by the 50/30/20 rule — 50% needs, 30% wants, 20% savings. Every transaction you add updates the dashboard, the planner and the charts at once. <button class="linklike" id="resetDemo">Reset demo data</button></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
